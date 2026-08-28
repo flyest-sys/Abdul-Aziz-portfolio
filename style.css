@@ -179,6 +179,40 @@ section h2 {
 }
 
 
+/* Hire Me */
+
+.hire-intro {
+    max-width: 650px;
+    color: #bdbdbd;
+    margin-bottom: 40px;
+}
+
+.hire-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.hire-card {
+    padding: 30px;
+    border: 1px solid #333;
+}
+
+.hire-card h3 {
+    margin-bottom: 15px;
+}
+
+.hire-card ul {
+    list-style: none;
+    color: #aaa;
+}
+
+.hire-card li {
+    margin-bottom: 8px;
+}
+
+
 /* Football */
 
 #football p {
@@ -322,6 +356,10 @@ footer {
     }
 
     .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hire-grid {
         grid-template-columns: 1fr;
     }
 }
